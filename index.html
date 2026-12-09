@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#FFF4F8" />
+    <meta name="color-scheme" content="light" />
+    <meta name="description" content="The best girlfriend ever — для Настюши, с любовью от Ратмира." />
+    <title>The best girlfriend ever · Любимость</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml" />
+  </head>
+  <body data-state="loading">
+    <!-- SVG-фильтр для мягкого UV-искажения фото при наведении (только десктоп) -->
+    <svg class="svg-defs" aria-hidden="true" width="0" height="0">
+      <filter id="hover-ripple" x="-5%" y="-5%" width="110%" height="110%">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.018" numOctaves="2" seed="7" result="noise" />
+        <feDisplacementMap in="SourceGraphic" in2="noise" scale="0" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </svg>
+
+    <div class="grain" aria-hidden="true"></div>
+
+    <div class="cursor" aria-hidden="true">
+      <div class="cursor__ring"><span class="cursor__label"></span></div>
+      <div class="cursor__dot"></div>
+    </div>
+
+    <!-- Сцена 0 — прелоадер -->
+    <div class="preloader" data-state="loading" role="status" aria-live="polite">
+      <div class="preloader__curtain preloader__curtain--top"></div>
+      <div class="preloader__curtain preloader__curtain--bottom"></div>
+      <div class="preloader__inner">
+        <span class="preloader__heart"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.2l-1.4-1.3C5.4 15.2 2 12.1 2 8.4 2 5.4 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.4 22 8.4c0 3.7-3.4 6.8-8.6 11.5L12 21.2z"/></svg></span>
+        <p class="preloader__kicker">для Любимости</p>
+        <div class="preloader__count" aria-label="Загрузка"><span class="preloader__num">0</span><sup>%</sup></div>
+        <div class="preloader__line"><span></span></div>
+        <div class="preloader__enter">
+          <button class="btn btn--love preloader__btn" data-sound="on" data-magnetic>Открыть подарок ✦</button>
+          <button class="preloader__mute" data-sound="off">без звука</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Фиксированный интерфейс -->
+    <header class="topbar">
+      <a href="#hero" class="topbar__mark" data-scroll-to aria-label="В начало">Н <span>✦</span> Р</a>
+      <div class="topbar__progress" aria-hidden="true"><span></span></div>
+      <span class="topbar__spacer" aria-hidden="true"></span>
+    </header>
+
+    <main id="app">
+      <!-- Сцена 1 — Hero -->
+      <section class="hero" id="hero" aria-label="Посвящение">
+        <canvas class="hero__canvas" aria-hidden="true"></canvas>
+        <div class="hero__veil" aria-hidden="true"></div>
+        <div class="hero__content">
+          <p class="kicker hero__kicker">для Любимости · от Ратмира</p>
+          <h1 class="hero__name" data-hero-name>Настюша</h1>
+          <p class="hero__tagline" data-hero-tagline>The best girlfriend ever</p>
+          <p class="hero__meta" data-hero-meta><span>15 лет</span><i aria-hidden="true">♡</i><span>09.12</span></p>
+          <p class="hero__tap">нажми на сердце ♡</p>
+        </div>
+        <a href="#childhood" class="hero__cue" data-scroll-to>
+          <span>листай</span>
+          <i aria-hidden="true"></i>
+        </a>
+      </section>
+
+      <!-- Сцена 1.5 — Глава I: возраст, внутри которого растут фото -->
+      <section class="childhood" id="childhood" aria-label="Глава I">
+        <div class="age">
+          <div class="age__stage">
+            <p class="kicker age__kicker">Глава I</p>
+            <svg class="age__svg" viewBox="0 110 1200 780" role="img" aria-label="15 лет">
+              <defs>
+                <mask id="age-mask" maskUnits="userSpaceOnUse" x="0" y="110" width="1200" height="780">
+                  <rect x="0" y="110" width="1200" height="780" fill="#000" />
+                  <image class="age__mask" x="0" y="110" width="1200" height="780" preserveAspectRatio="none" />
+                </mask>
+              </defs>
+              <g mask="url(#age-mask)">
+                <rect class="age__base" x="0" y="110" width="1200" height="780" />
+                <g class="age__photos"></g>
+              </g>
+            </svg>
+            <p class="age__unit" aria-hidden="true">лет</p>
+            <p class="age__hint" aria-hidden="true">листай ↓</p>
+          </div>
+        </div>
+
+        <div class="snaps" aria-label="Детские фото"></div>
+      </section>
+
+      <!-- Сцена 2 — Портрет Любимой -->
+      <section class="portrait section" id="portrait" aria-labelledby="portrait-title">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="kicker">Глава II</p>
+            <h2 class="section__title" id="portrait-title" data-split>Портрет <em>Любимой</em></h2>
+          </div>
+          <p class="section__aside" data-reveal>Что я в тебе обожаю.</p>
+        </header>
+        <div class="bento"></div>
+      </section>
+
+      <!-- Сцена 3 — Мы вместе -->
+      <section class="together section" id="together" aria-labelledby="together-title">
+        <header class="section__head section__head--center">
+          <p class="kicker">Глава III · с 18.04.2026</p>
+          <h2 class="section__title" id="together-title" data-split>Мы <em>вместе</em></h2>
+        </header>
+        <div class="timer" role="timer" aria-live="off">
+          <div class="timer__cell"><span class="timer__num" data-unit="days">0</span><span class="timer__unit">дней</span></div>
+          <div class="timer__cell"><span class="timer__num" data-unit="hours">00</span><span class="timer__unit">часов</span></div>
+          <div class="timer__cell"><span class="timer__num" data-unit="minutes">00</span><span class="timer__unit">минут</span></div>
+          <div class="timer__cell"><span class="timer__num" data-unit="seconds">00</span><span class="timer__unit">секунд</span></div>
+        </div>
+        <p class="together__extra" data-reveal></p>
+        <figure class="together__origin" data-reveal>
+          <span class="together__badge">«Мистер Осень»</span>
+          <blockquote></blockquote>
+        </figure>
+      </section>
+
+      <!-- Сцена 4 — Наши счастливые моменты -->
+      <section class="moments" id="moments" aria-labelledby="moments-title">
+        <div class="moments__pin">
+          <header class="moments__head">
+            <p class="kicker">Глава IV</p>
+            <h2 class="section__title" id="moments-title" data-split>Наши <em>счастливые</em> моменты</h2>
+            <p class="moments__hint" data-reveal>Каждая карточка — целая история. Открой.</p>
+          </header>
+          <div class="moments__track"></div>
+          <div class="moments__progress" aria-hidden="true"><span></span></div>
+        </div>
+      </section>
+
+      <!-- Сцена 5 — мемы -->
+      <section class="memes section" id="memes" aria-labelledby="memes-title">
+        <header class="section__head section__head--split">
+          <div>
+            <p class="kicker">Глава V</p>
+            <h2 class="section__title" id="memes-title" data-split>Только <em>наше</em></h2>
+          </div>
+          <p class="section__aside memes__aside" data-reveal></p>
+        </header>
+        <div class="stickers" aria-label="Наши мемы"></div>
+      </section>
+
+      <!-- Сцена 6 — финал -->
+      <section class="finale" id="finale" aria-labelledby="finale-title">
+        <canvas class="finale__canvas" aria-hidden="true"></canvas>
+        <svg class="constellation" viewBox="-20 -18 40 34" aria-hidden="true" preserveAspectRatio="xMidYMid meet"></svg>
+        <div class="finale__inner">
+          <p class="kicker">Финал · письмо</p>
+          <h2 class="finale__title" id="finale-title" data-split>С днём рождения, <em>Настюша</em></h2>
+          <article class="letter"></article>
+          <div class="finale__wish">
+            <button class="btn btn--wish" data-magnetic>Загадать желание ✨</button>
+          </div>
+        </div>
+        <div class="celebrate" data-state="closed" aria-hidden="true">
+          <p class="kicker">09.12.2026</p>
+          <p class="celebrate__num">15</p>
+          <p class="celebrate__title">С днём рождения, <em>Любимость</em></p>
+          <p class="celebrate__sub">Желание загадано ♡</p>
+          <button class="btn btn--ghost celebrate__again">Ещё раз ♡</button>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <p>сделано с любовью · Ратмир → Настюша · 2026</p>
+        <a href="#hero" data-scroll-to>наверх ↑</a>
+      </footer>
+    </main>
+
+    <!-- Мини-плеер «Zombie» -->
+    <aside class="player" data-state="paused" data-open="false" aria-label="Наша песня">
+      <div class="player__bar">
+        <span class="player__cover" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 21.2l-1.4-1.3C5.4 15.2 2 12.1 2 8.4 2 5.4 4.4 3 7.4 3c1.7 0 3.4.8 4.6 2.1C13.2 3.8 14.9 3 16.6 3 19.6 3 22 5.4 22 8.4c0 3.7-3.4 6.8-8.6 11.5L12 21.2z"/></svg></span>
+        <div class="player__meta">
+          <p class="player__title">Zombie</p>
+          <p class="player__artist">The Cranberries · наша песня</p>
+        </div>
+        <button class="player__btn" aria-label="Включить песню">
+          <svg class="i-play" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5.5v13l11-6.5z"/></svg>
+          <svg class="i-pause" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M7 5h4v14H7zM13 5h4v14h-4z"/></svg>
+        </button>
+        <button class="player__toggle" aria-label="Развернуть плеер" aria-expanded="false">⌃</button>
+      </div>
+      <div class="player__progress" role="slider" aria-label="Позиция в песне" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" tabindex="0" hidden><span></span></div>
+      <p class="player__time" hidden><span class="player__cur">0:00</span><span class="player__dur">0:00</span></p>
+      <div class="player__panel">
+        <div class="player__links"></div>
+      </div>
+    </aside>
+
+    <!-- Модалка истории -->
+    <div class="story" data-state="closed" role="dialog" aria-modal="true" aria-labelledby="story-title" hidden>
+      <div class="story__backdrop" data-close></div>
+      <div class="story__panel">
+        <div class="story__handle" aria-hidden="true"><span></span></div>
+        <button class="story__close" data-close data-magnetic aria-label="Закрыть">Закрыть ✕</button>
+        <div class="story__scroll" data-lenis-prevent>
+          <div class="story__media">
+            <div class="swiper story__swiper"><div class="swiper-wrapper"></div></div>
+            <div class="story__pagination"></div>
+          </div>
+          <div class="story__body">
+            <p class="story__pill"></p>
+            <p class="story__index"></p>
+            <h2 class="story__title" id="story-title"></h2>
+            <p class="story__teaser"></p>
+            <div class="story__text"></div>
+            <aside class="story__quote">
+              <span class="kicker">памятная деталь</span>
+              <p></p>
+            </aside>
+          </div>
+        </div>
+        <nav class="story__nav" aria-label="Навигация по моментам">
+          <button class="story__prev">← <span>Предыдущий момент</span></button>
+          <span class="story__count"></span>
+          <button class="story__next"><span>Следующий момент</span> →</button>
+        </nav>
+      </div>
+    </div>
+
+    <!-- Лайтбокс -->
+    <div class="lightbox" data-state="closed" role="dialog" aria-modal="true" aria-label="Просмотр фото" hidden>
+      <button class="lightbox__close" data-close aria-label="Закрыть">✕</button>
+      <button class="lightbox__arrow lightbox__arrow--prev" aria-label="Предыдущее фото">←</button>
+      <figure class="lightbox__stage">
+        <div class="lightbox__frame"><img class="lightbox__img" alt="" /></div>
+        <figcaption class="lightbox__caption"></figcaption>
+        <p class="lightbox__count"></p>
+      </figure>
+      <button class="lightbox__arrow lightbox__arrow--next" aria-label="Следующее фото">→</button>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,52 @@
+/* Розово-сиреневая тема — единственное место, где определяются цвета (см. frontend-editorial-design/SKILL.md) */
+:root {
+  --bg: #fff4f8;
+  --bg-blush: #fde7f0;
+  --bg-lilac: #f3eafd;
+  --bg-dusk: #2a0e2c;
+  --bg-dusk-2: #45195a;
+
+  --ink: #3a1036;
+  --ink-soft: #7b4d74;
+  --ink-faint: rgba(58, 16, 54, 0.55);
+
+  --rose: #ef5fa7;
+  --rose-soft: #f7a8cb;
+  --pink-mist: #fcd3e5;
+  --orchid: #9d5ce6;
+  --lilac: #c9b0f4;
+  --berry: #b3307a;
+  --white: #ffffff;
+
+  --grad-love: linear-gradient(135deg, #f78fc0 0%, #c38bf2 100%);
+  --grad-love-deep: linear-gradient(135deg, #ef5fa7 0%, #9d5ce6 100%);
+  --grad-hero: radial-gradient(circle at 50% 35%, #fde3f0 0%, #f6e6fb 45%, #fff4f8 100%);
+  --grad-dusk: radial-gradient(circle at 50% 20%, #5a2370 0%, #3a1240 50%, #2a0e2c 100%);
+
+  --glass: rgba(255, 255, 255, 0.58);
+  --glass-border: 1px solid rgba(255, 255, 255, 0.8);
+  --hairline: rgba(157, 92, 230, 0.2);
+  --shadow-soft: 0 24px 60px rgba(157, 60, 130, 0.18);
+  --shadow-card: 0 30px 70px rgba(122, 40, 100, 0.2);
+  --glow: 0 0 60px rgba(239, 95, 167, 0.28);
+
+  --font-serif: 'Cormorant Garamond', 'Times New Roman', serif;
+  --font-sans: 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-hand: 'Caveat', 'Segoe Print', cursive;
+  --font-mono: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+
+  --fs-hero: clamp(4.4rem, min(19vw, 19vh), 15rem);
+  --fs-h2: clamp(2.6rem, 7.2vw, 6.4rem);
+  --fs-body: clamp(1rem, 0.35vw + 0.92rem, 1.18rem);
+  --fs-small: 0.74rem;
+
+  --gutter: max(16px, clamp(16px, 4vw, 64px));
+  --gutter-l: max(var(--gutter), env(safe-area-inset-left));
+  --gutter-r: max(var(--gutter), env(safe-area-inset-right));
+  --space-section: clamp(6rem, 14vw, 12rem);
+  --radius: 14px;
+  --radius-lg: 24px;
+
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+}

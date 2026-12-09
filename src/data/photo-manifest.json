@@ -1,0 +1,292 @@
+{
+  "solo/solo1.jpg": {
+    "w": 1280,
+    "h": 720,
+    "thumb": true
+  },
+  "solo/solo10.jpg": {
+    "w": 960,
+    "h": 1280,
+    "thumb": true
+  },
+  "solo/solo11.jpg": {
+    "w": 2000,
+    "h": 1500,
+    "thumb": true
+  },
+  "solo/solo12.jpg": {
+    "w": 1500,
+    "h": 2000,
+    "thumb": true
+  },
+  "solo/solo13.jpg": {
+    "w": 1179,
+    "h": 1472,
+    "thumb": true
+  },
+  "solo/solo14.jpg": {
+    "w": 2000,
+    "h": 1500,
+    "thumb": true
+  },
+  "solo/solo15.jpg": {
+    "w": 2000,
+    "h": 1500,
+    "thumb": true
+  },
+  "solo/solo16.jpg": {
+    "w": 1125,
+    "h": 2000,
+    "thumb": true
+  },
+  "solo/solo17.jpg": {
+    "w": 959,
+    "h": 1280,
+    "thumb": true
+  },
+  "solo/solo18.jpg": {
+    "w": 2000,
+    "h": 1500,
+    "thumb": true
+  },
+  "solo/solo2.jpg": {
+    "w": 1280,
+    "h": 960,
+    "thumb": true
+  },
+  "solo/solo3.jpg": {
+    "w": 959,
+    "h": 1280,
+    "thumb": true
+  },
+  "solo/solo4.jpg": {
+    "w": 1333,
+    "h": 2000,
+    "thumb": true
+  },
+  "solo/solo5.jpg": {
+    "w": 2000,
+    "h": 1500,
+    "thumb": true
+  },
+  "solo/solo6.jpg": {
+    "w": 1500,
+    "h": 2000,
+    "thumb": true
+  },
+  "solo/solo7.jpg": {
+    "w": 1500,
+    "h": 2000,
+    "thumb": true
+  },
+  "solo/solo8.jpg": {
+    "w": 1125,
+    "h": 2000,
+    "thumb": true
+  },
+  "solo/solo9.jpg": {
+    "w": 960,
+    "h": 1280,
+    "thumb": true
+  },
+  "childhood/childhood1.jpg": {
+    "w": 590,
+    "h": 582,
+    "thumb": true
+  },
+  "childhood/childhood10.jpg": {
+    "w": 1500,
+    "h": 2000,
+    "thumb": true
+  },
+  "childhood/childhood11.jpg": {
+    "w": 2000,
+    "h": 1500,
+    "thumb": true
+  },
+  "childhood/childhood12.jpg": {
+    "w": 1280,
+    "h": 948,
+    "thumb": true
+  },
+  "childhood/childhood13.jpg": {
+    "w": 1280,
+    "h": 960,
+    "thumb": true
+  },
+  "childhood/childhood2.jpg": {
+    "w": 1179,
+    "h": 1159,
+    "thumb": true
+  },
+  "childhood/childhood3.jpg": {
+    "w": 296,
+    "h": 486,
+    "thumb": true
+  },
+  "childhood/childhood4.jpg": {
+    "w": 1115,
+    "h": 835,
+    "thumb": true
+  },
+  "childhood/childhood5.jpg": {
+    "w": 720,
+    "h": 1280,
+    "thumb": true
+  },
+  "childhood/childhood6.jpg": {
+    "w": 1043,
+    "h": 1280,
+    "thumb": true
+  },
+  "childhood/childhood7.jpg": {
+    "w": 493,
+    "h": 616,
+    "thumb": true
+  },
+  "childhood/childhood8.jpg": {
+    "w": 935,
+    "h": 1280,
+    "thumb": true
+  },
+  "childhood/childhood9.jpg": {
+    "w": 1280,
+    "h": 960,
+    "thumb": true
+  },
+  "childhood/childhood_then.jpg": {
+    "w": 599,
+    "h": 799,
+    "thumb": true
+  },
+  "moments/18april1.jpg": {
+    "w": 960,
+    "h": 1280,
+    "thumb": true
+  },
+  "moments/18april2.jpg": {
+    "w": 1069,
+    "h": 1280,
+    "thumb": true
+  },
+  "moments/18april3.jpg": {
+    "w": 677,
+    "h": 839,
+    "thumb": true
+  },
+  "moments/1may1.jpg": {
+    "w": 1280,
+    "h": 960,
+    "thumb": true
+  },
+  "moments/1may2.jpg": {
+    "w": 1280,
+    "h": 960,
+    "thumb": true
+  },
+  "moments/1may3.jpg": {
+    "w": 1280,
+    "h": 960,
+    "thumb": true
+  },
+  "moments/1may4.jpg": {
+    "w": 1280,
+    "h": 960,
+    "thumb": true
+  },
+  "moments/1may5.jpg": {
+    "w": 960,
+    "h": 1280,
+    "thumb": true
+  },
+  "moments/28august1.jpg": {
+    "w": 1280,
+    "h": 720,
+    "thumb": true
+  },
+  "moments/28august2.jpg": {
+    "w": 1500,
+    "h": 2000,
+    "thumb": true
+  },
+  "moments/28may1.jpg": {
+    "w": 1280,
+    "h": 960,
+    "thumb": true
+  },
+  "moments/28may2.jpg": {
+    "w": 2000,
+    "h": 1500,
+    "thumb": true
+  },
+  "moments/28may3.jpg": {
+    "w": 1500,
+    "h": 2000,
+    "thumb": true
+  },
+  "moments/28may4.jpg": {
+    "w": 960,
+    "h": 1280,
+    "thumb": true
+  },
+  "moments/28may5.jpg": {
+    "w": 960,
+    "h": 1280,
+    "thumb": true
+  },
+  "moments/28may6.jpg": {
+    "w": 960,
+    "h": 1280,
+    "thumb": true
+  },
+  "moments/28may7.jpg": {
+    "w": 2000,
+    "h": 1500,
+    "thumb": true
+  },
+  "moments/28may8.jpg": {
+    "w": 960,
+    "h": 1280,
+    "thumb": true
+  },
+  "moments/2october1.jpg": {
+    "w": 1280,
+    "h": 960,
+    "thumb": true
+  },
+  "moments/2october2.jpg": {
+    "w": 1499,
+    "h": 2000,
+    "thumb": true
+  },
+  "moments/2october3.jpg": {
+    "w": 2000,
+    "h": 1500,
+    "thumb": true
+  },
+  "moments/2october4.jpg": {
+    "w": 682,
+    "h": 1280,
+    "thumb": true
+  },
+  "moments/30october1.jpg": {
+    "w": 1280,
+    "h": 960,
+    "thumb": true
+  },
+  "moments/30october2.jpg": {
+    "w": 960,
+    "h": 1280,
+    "thumb": true
+  },
+  "moments/30october3.jpg": {
+    "w": 1500,
+    "h": 2000,
+    "thumb": true
+  },
+  "moments/30october4.jpg": {
+    "w": 1500,
+    "h": 2000,
+    "thumb": true
+  }
+}
