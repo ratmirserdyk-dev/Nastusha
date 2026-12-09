@@ -9,7 +9,7 @@
     "predev": "node scripts/import-photos.mjs",
     "dev": "vite",
     "prebuild": "node scripts/import-photos.mjs",
-    "build": "vite build",
+    "build": "node ./node_modules/vite/bin/vite.js build",
     "preview": "vite preview --host"
   },
   "dependencies": {
